@@ -8,5 +8,5 @@ function cabecera_html(string $titulo, string $desc = ''): void {
     echo '<meta name="theme-color" content="#f8f6f1">';
     echo '<link rel="icon" type="image/png" href="assets/img/ico.png">';
     echo '<link rel="stylesheet" href="assets/css/base.css?v=' . @filemtime(__DIR__ . '/../assets/css/base.css') . '">';
-    echo '</head><body>';
+    echo '<base href="/">'; echo '</head><body>';
 }
