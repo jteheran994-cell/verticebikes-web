@@ -14,5 +14,5 @@ pagina('Garantía', <<<'HTML'
 </ul>
 <h3>Cómo se ejerce</h3>
 <p>Trae la bici, la factura y el relato de la falla. Abrimos el caso con el fabricante, que decide reparación o cambio. El plazo de respuesta lo define la marca.</p>
-<p>Centro de garantías: <?php echo DIRECC; ?>, lunes a viernes de 9:00 a 16:00.</p>
+<p>Centro de garantías: Av. Francisco de Miranda, Torre Delta, PB, Los Palos Grandes, Caracas, lunes a viernes de 9:00 a 16:00.</p>
 HTML);

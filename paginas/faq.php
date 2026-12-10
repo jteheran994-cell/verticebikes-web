@@ -16,5 +16,5 @@ pagina('Preguntas frecuentes', <<<'HTML'
 <h3>¿Puedo devolver una bici rodada?</h3>
 <p>Sí, dentro de 7 días y con menos de 5 km, sin señales de uso.</p>
 <h3>¿Cómo agendo el taller?</h3>
-<p>Por WhatsApp al <?php echo WHATS; ?> o en el mostrador. Hay cupos de lunes a sábado.</p>
+<p>Por WhatsApp al +58 414 555 8899 o en el mostrador. Hay cupos de lunes a sábado.</p>
 HTML);
