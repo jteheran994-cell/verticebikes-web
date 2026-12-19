@@ -1,7 +1,7 @@
 <?php
 require __DIR__ . '/_marco.php';
 pagina('Política de privacidad', <<<'HTML'
-<p>Vértice Bikes, C.A. trata datos personales para procesar pedidos, entregar, atender garantías y enviar novedades.</p>
+<p>Vértice Bikes trata datos personales para procesar pedidos, entregar, atender garantías y enviar novedades.</p>
 <h3>Datos recolectados</h3>
 <p>Nombre, apellido, cédula, teléfono, correo y dirección. Los datos de tarjeta no se almacenan completos en el sitio.</p>
 <h3>Finalidad</h3>

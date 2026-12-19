@@ -52,7 +52,7 @@ menu_html();
           <label style="font-size:13px">Referencia<input name="ref" required style="width:100%;padding:11px;margin-top:5px"></label>
         <?php } elseif ($d['pago'] === 'zelle') { ?>
           <h3 style="font-size:16px;margin-bottom:10px">Zelle</h3>
-          <div class="aviso info">Envía <?php echo precio($tot); ?> a <b>pagos@verticebikes.com</b>, titular Vértice Bikes C.A.</div>
+          <div class="aviso info">Envía <?php echo precio($tot); ?> a <b>pagos@verticebikes.com</b>, titular Vértice Bikes</div>
           <label style="font-size:13px">Correo del titular<input name="ref" required type="email" style="width:100%;padding:11px;margin-top:5px"></label>
         <?php } elseif ($d['pago'] === 'tarjeta') { ?>
           <h3 style="font-size:16px;margin-bottom:10px">Tarjeta</h3>

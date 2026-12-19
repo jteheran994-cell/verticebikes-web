@@ -8,7 +8,7 @@ pagina('Preguntas frecuentes', <<<'HTML'
 <h3>¿Puedo pagar con Zelle?</h3>
 <p>Sí, y también con pago móvil, transferencia, tarjeta o efectivo contra entrega.</p>
 <h3>¿Emiten factura fiscal?</h3>
-<p>Sí, con RIF J-40987654-3. Para crédito a empresas se pide ficha de cliente.</p>
+<p>Sí, con RIF V-19045673-4. Para crédito a empresas se pide ficha de cliente.</p>
 <h3>¿Ajustan una bici comprada en otro lado?</h3>
 <p>Sí, el taller atiende cualquier marca con cita previa.</p>
 <h3>¿Tienen garantía las bicis usadas?</h3>

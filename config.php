@@ -3,7 +3,7 @@ declare(strict_types=1);
 if (session_status() !== PHP_SESSION_ACTIVE) { @session_start(); }
 const MARCA = 'Vértice Bikes';
 const ESLOGAN = 'Bicicletas, repuestos y taller para quien pedalea en serio';
-const RIF = 'J-40987654-3';
+const RIF = 'V-19045673-4';
 const TELF = '+58 412 093 7680';
 const WHATS = '+58 412 093 7680';
 const CORREO = 'ventas@verticebikes.com';

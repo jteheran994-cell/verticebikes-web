@@ -1,7 +1,7 @@
 <?php
 require __DIR__ . '/_marco.php';
 pagina('Términos y condiciones', <<<'HTML'
-<p>Comprar en este sitio implica aceptar estos términos. Vende Vértice Bikes, C.A., RIF J-40987654-3.</p>
+<p>Comprar en este sitio implica aceptar estos términos. Vende Vértice Bikes, RIF V-19045673-4.</p>
 <h3>1. Precios</h3>
 <p>Publicados en dólares con IVA incluido. El pago en bolívares se calcula a la tasa del día. El pedido confirmado respeta el precio de ese momento.</p>
 <h3>2. Existencia</h3>
