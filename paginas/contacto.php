@@ -1,52 +1,50 @@
 <?php
-require __DIR__ . '/../config.php';
-require __DIR__ . '/../inc/cesta.php';
-require __DIR__ . '/../inc/catalogo.php';
-require __DIR__ . '/../inc/head.php';
-require __DIR__ . '/../inc/top.php';
-require __DIR__ . '/../inc/base.php';
+require __DIR__ . '/_marco.php';
 
 $ok = false;
-$err = [];
-$v = ['nom'=>'','mail'=>'','tel'=>'','asunto'=>'Consulta de producto','msg'=>''];
+$err = '';
 if ($_SERVER['REQUEST_METHOD'] === 'POST') {
-    foreach ($v as $k => $d) { $v[$k] = trim((string)($_POST[$k] ?? $d)); }
-    if ($v['nom'] === '') { $err['nom'] = 1; }
-    if (!filter_var($v['mail'], FILTER_VALIDATE_EMAIL)) { $err['mail'] = 1; }
-    if (mb_strlen($v['msg']) < 12) { $err['msg'] = 1; }
-    if (!$err) { $ok = true; $v = ['nom'=>'','mail'=>'','tel'=>'','asunto'=>'Consulta de producto','msg'=>'']; }
+    $n = trim((string)($_POST['nombre'] ?? ''));
+    $c = trim((string)($_POST['correo'] ?? ''));
+    $m = trim((string)($_POST['mensaje'] ?? ''));
+    if (mb_strlen($n) < 3) { $err = 'Indica tu nombre completo.'; }
+    elseif (!filter_var($c, FILTER_VALIDATE_EMAIL)) { $err = 'Revisa el correo, no tiene formato válido.'; }
+    elseif (mb_strlen($m) < 12) { $err = 'Cuéntanos un poco más en el mensaje.'; }
+    else { $ok = true; }
 }
-cabecera_html('Contacto');
-menu_html();
-?>
-<div class="contenedor" style="max-width:880px">
-  <div class="migas"><a href="../index.php">Inicio</a> › Contacto</div>
-  <div class="titulo-seccion"><h2>Escríbenos</h2><span>Respuesta en menos de 24 horas hábiles</span></div>
-  <?php if ($ok) { ?><div class="aviso ok">Mensaje enviado. Te respondemos al correo indicado.</div><?php } ?>
-  <?php if ($err) { ?><div class="aviso err">Revisa los campos marcados.</div><?php } ?>
-  <div style="display:grid;grid-template-columns:1fr 290px;gap:22px;align-items:start">
-    <form method="post" style="background:#fff;border:1px solid var(--linea);border-radius:14px;padding:18px">
-      <div class="rejilla" style="grid-template-columns:1fr 1fr;gap:11px">
-        <label>Nombre<input name="nom" value="<?php echo e($v['nom']); ?>" style="width:100%;padding:11px"></label>
-        <label>Correo<input name="mail" type="email" value="<?php echo e($v['mail']); ?>" style="width:100%;padding:11px"></label>
-      </div>
-      <div class="rejilla" style="grid-template-columns:1fr 1fr;gap:11px;margin-top:11px">
-        <label>Teléfono<input name="tel" value="<?php echo e($v['tel']); ?>" style="width:100%;padding:11px"></label>
-        <label>Asunto<select name="asunto" style="width:100%;padding:11px">
-          <?php foreach (['Consulta de producto','Estado de pedido','Taller y citas','Garantía','Devolución','Otro'] as $a) { echo '<option' . ($a === $v['asunto'] ? ' selected' : '') . '>' . e($a) . '</option>'; } ?>
-        </select></label>
-      </div>
-      <label style="display:block;margin-top:11px">Mensaje<textarea name="msg" rows="6" style="width:100%;padding:11px"><?php echo e($v['msg']); ?></textarea></label>
-      <button class="btn btn-naranja" type="submit" style="margin-top:13px">Enviar</button>
+$aviso = '';
+if ($ok) { $aviso = '<div class="aviso ok">Mensaje recibido. Te respondemos en un máximo de 4 horas hábiles al correo indicado.</div>'; }
+elseif ($err !== '') { $aviso = '<div class="aviso err">' . e($err) . '</div>'; }
+
+pagina('Contacto', $aviso . <<<'HTML'
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:start">
+  <div>
+    <p>Escríbenos o pásate por la tienda. Para taller y garantías, ten a mano el número de orden.</p>
+    <form method="post" style="display:grid;gap:11px;margin-top:16px">
+      <input name="nombre" placeholder="Nombre y apellido" required style="padding:11px 13px;border:1px solid #d8d5cc;border-radius:8px;background:#fff">
+      <input name="correo" type="email" placeholder="Correo electrónico" required style="padding:11px 13px;border:1px solid #d8d5cc;border-radius:8px;background:#fff">
+      <input name="telefono" placeholder="Teléfono (opcional)" style="padding:11px 13px;border:1px solid #d8d5cc;border-radius:8px;background:#fff">
+      <select name="asunto" style="padding:11px 13px;border:1px solid #d8d5cc;border-radius:8px;background:#fff">
+        <option>Consulta de producto</option>
+        <option>Estado de mi pedido</option>
+        <option>Taller y citas</option>
+        <option>Garantía o devolución</option>
+        <option>Otro</option>
+      </select>
+      <textarea name="mensaje" rows="6" placeholder="Describe tu caso" required style="padding:11px 13px;border:1px solid #d8d5cc;border-radius:8px;background:#fff;resize:vertical"></textarea>
+      <button type="submit" style="padding:12px;border:0;border-radius:8px;background:#0e6b4f;color:#fff;font-weight:700;cursor:pointer">Enviar mensaje</button>
+      <small style="color:#6b6b6b">O escríbenos directo a <a href="mailto:ventas@verticebikes.com" style="color:#0e6b4f">ventas@verticebikes.com</a></small>
     </form>
-    <aside class="cat" style="background:#fff">
-      <b>Tienda y taller</b>
-      <small><?php echo DIRECC; ?></small>
-      <small>Teléfono <?php echo TELF; ?></small>
-      <small>WhatsApp <?php echo WHATS; ?></small>
-      <small><?php echo CORREO; ?></small>
-      <small>Lunes a sábado 8:00 a 17:00</small>
-    </aside>
+  </div>
+  <div>
+    <h3>Tienda y taller</h3>
+    <p>Av. Francisco de Miranda, Torre Delta, PB, Los Palos Grandes, Caracas.<br>Lunes a viernes 8:00 am a 6:00 pm. Sábado 9:00 am a 2:00 pm.</p>
+    <h3>Contacto directo</h3>
+    <p>WhatsApp y llamadas: +58 414 555 8899<br>Ventas: ventas@verticebikes.com<br>Taller: taller@verticebikes.com<br>Facturación: cobranzas@verticebikes.com</p>
+    <p>RIF J-40987654-3. Retiros y entregas hasta las 5:00 pm.</p>
+    <div style="border:1px solid #d8d5cc;border-radius:12px;overflow:hidden;margin-top:14px">
+      <iframe src="https://www.google.com/maps?q=Torre+Delta+Los+Palos+Grandes+Caracas&output=embed" width="100%" height="250" style="border:0;display:block" loading="lazy"></iframe>
+    </div>
   </div>
 </div>
-<?php pie_html(); ?>
+HTML);
