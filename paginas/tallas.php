@@ -13,5 +13,5 @@ pagina('Guía de tallas', <<<'HTML'
 <h3>Indumentaria</h3>
 <p>Jersey y culote se eligen por contorno de pecho y cadera. Si dudas, toma la talla mayor: el corte es ajustado.</p>
 <h3>Si quedas entre dos tallas</h3>
-<p>Escríbenos por WhatsApp al +58 414 555 8899 con tu estatura y entrepierna y te orientamos. También puedes venir a la tienda y probar sobre rodillo.</p>
+<p>Escríbenos por WhatsApp al +58 412 093 7680 con tu estatura y entrepierna y te orientamos. También puedes venir a la tienda y probar sobre rodillo.</p>
 HTML);

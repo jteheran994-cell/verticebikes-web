@@ -39,7 +39,7 @@ menu_html();
           <table style="font-size:14px;border-collapse:collapse;margin-bottom:12px">
             <tr><th style="text-align:left;padding:7px 13px;background:var(--fondo);border:1px solid var(--linea)">Banco</th><td style="padding:7px 13px;border:1px solid var(--linea)">Mercantil · 0105</td></tr>
             <tr><th style="text-align:left;padding:7px 13px;background:var(--fondo);border:1px solid var(--linea)">RIF</th><td style="padding:7px 13px;border:1px solid var(--linea)"><?php echo RIF; ?></td></tr>
-            <tr><th style="text-align:left;padding:7px 13px;background:var(--fondo);border:1px solid var(--linea)">Teléfono</th><td style="padding:7px 13px;border:1px solid var(--linea)">0414-5558899</td></tr>
+            <tr><th style="text-align:left;padding:7px 13px;background:var(--fondo);border:1px solid var(--linea)">Teléfono</th><td style="padding:7px 13px;border:1px solid var(--linea)">0412-0937680</td></tr>
           </table>
           <label style="font-size:13px">Referencia del pago<input name="ref" required style="width:100%;padding:11px;margin-top:5px"></label>
         <?php } elseif ($d['pago'] === 'transf') { ?>

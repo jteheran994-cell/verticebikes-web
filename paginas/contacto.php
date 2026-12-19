@@ -40,7 +40,7 @@ pagina('Contacto', $aviso . <<<'HTML'
     <h3>Tienda y taller</h3>
     <p>Av. Francisco de Miranda, Torre Delta, PB, Los Palos Grandes, Caracas.<br>Lunes a viernes 8:00 am a 6:00 pm. Sábado 9:00 am a 2:00 pm.</p>
     <h3>Contacto directo</h3>
-    <p>WhatsApp y llamadas: +58 414 555 8899<br>Ventas: ventas@verticebikes.com<br>Taller: taller@verticebikes.com<br>Facturación: cobranzas@verticebikes.com</p>
+    <p>WhatsApp y llamadas: +58 412 093 7680<br>Ventas: ventas@verticebikes.com<br>Taller: taller@verticebikes.com<br>Facturación: cobranzas@verticebikes.com</p>
     <p>RIF J-40987654-3. Retiros y entregas hasta las 5:00 pm.</p>
     <div style="border:1px solid #d8d5cc;border-radius:12px;overflow:hidden;margin-top:14px">
       <iframe src="https://www.google.com/maps?q=Torre+Delta+Los+Palos+Grandes+Caracas&output=embed" width="100%" height="250" style="border:0;display:block" loading="lazy"></iframe>

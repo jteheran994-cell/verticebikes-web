@@ -14,5 +14,5 @@ pagina('Envíos y entregas', <<<'HTML'
 <p>Caracas: mismo día. Miranda: 24 horas. Interior: agencia de carga con flete por cobrar, guía enviada por correo.</p>
 <h3>Requisitos</h3>
 <p>Recibe el titular con cédula. Si nadie atiende, se reprograma una vez con recargo de $3,00.</p>
-<p>Dudas: <b>+58 212 555 8877</b> o WhatsApp <b>+58 414 555 8899</b>.</p>
+<p>Dudas: <b>+58 412 093 7680</b> o WhatsApp <b>+58 412 093 7680</b>.</p>
 HTML);

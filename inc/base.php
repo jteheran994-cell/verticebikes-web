@@ -32,7 +32,7 @@ function pie_html(): void {
     <div class="pagos"><span>Pago Móvil</span><span>Transferencia</span><span>Zelle</span><span>Tarjeta</span><span>Cashea</span></div>
   </div>
 </div>
-<a class="wa" href="https://wa.me/584145558899" target="_blank" rel="noopener">WhatsApp</a>
+<a class="wa" href="https://wa.me/584120937680" target="_blank" rel="noopener">WhatsApp</a>
 </footer>
 <script src="assets/js/main.js"></script>
 </body></html>

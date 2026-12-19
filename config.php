@@ -4,8 +4,8 @@ if (session_status() !== PHP_SESSION_ACTIVE) { @session_start(); }
 const MARCA = 'Vértice Bikes';
 const ESLOGAN = 'Bicicletas, repuestos y taller para quien pedalea en serio';
 const RIF = 'J-40987654-3';
-const TELF = '+58 212 555 8877';
-const WHATS = '+58 414 555 8899';
+const TELF = '+58 412 093 7680';
+const WHATS = '+58 412 093 7680';
 const CORREO = 'ventas@verticebikes.com';
 const DIRECC = 'Av. Francisco de Miranda, Torre Delta, PB, Los Palos Grandes, Caracas';
 const TASA = 36.50;

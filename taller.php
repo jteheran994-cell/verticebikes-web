@@ -21,6 +21,6 @@ menu_html();
     <tr><td style="padding:10px;border:1px solid var(--linea)">Mantenimiento completo</td><td style="padding:10px;border:1px solid var(--linea)">$55</td><td style="padding:10px;border:1px solid var(--linea)">1 día</td></tr>
   </table>
   <div class="aviso info">Citas por WhatsApp <b><?php echo WHATS; ?></b> o en el mostrador. <?php echo DIRECC; ?>, lunes a sábado de 8:00 a 17:00.</div>
-  <a class="btn btn-naranja" href="https://wa.me/584145558899" target="_blank" rel="noopener">Agendar por WhatsApp</a>
+  <a class="btn btn-naranja" href="https://wa.me/584120937680" target="_blank" rel="noopener">Agendar por WhatsApp</a>
 </div>
 <?php pie_html(); ?>
