@@ -34,7 +34,7 @@ function pie_html(): void {
 </div>
 <a class="wa" href="https://wa.me/584120937680" target="_blank" rel="noopener">WhatsApp</a>
 </footer>
-<script src="assets/js/main.js"></script>
+<script src="/assets/js/main.js"></script>
 </body></html>
 <?php
 }
